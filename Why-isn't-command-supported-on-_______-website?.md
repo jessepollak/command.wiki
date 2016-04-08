@@ -4,6 +4,7 @@ If you'd like more information on why specific pages don't work or if you'd like
 
 * [Facebook, Messenger, and other Facebook owned properties](https://github.com/jessepollak/command/issues/24)
 * [Twitter](https://github.com/jessepollak/command/issues/25)
+* [Google Hangouts](https://github.com/jessepollak/command/issues/30)
 
 We are working to get as many of these fixed as we can and would love your help!
 
