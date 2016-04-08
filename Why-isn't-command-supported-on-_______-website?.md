@@ -7,5 +7,3 @@ If you'd like more information on why specific pages don't work or if you'd like
 * [Google Hangouts](https://github.com/jessepollak/command/issues/30)
 
 We are working to get as many of these fixed as we can and would love your help!
-
-![3o8dp4AJDl5aI4qqI0](https://media0.giphy.com/media/3o8dp4AJDl5aI4qqI0/giphy.gif)
